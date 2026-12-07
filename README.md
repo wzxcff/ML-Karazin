@@ -22,7 +22,8 @@ Repository structure
 ├── .gitignore
 ├── README.md
 ├── data/
-│   └── bodyfat.csv          # dataset for Lab 1 (not tracked, see below)
+│   ├── bodyfat.csv # dataset lab1
+│   └── train.csv  # dataset lab2+            
 ├── lab1/
 │   └── lab-1.ipynb
 └── lab2/
