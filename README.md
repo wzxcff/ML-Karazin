@@ -9,9 +9,10 @@ Group: KS-31
 
 
 Labs
-| № | Topic | Notebook |Status|
-|-|------|-----------|------|
-|1. | Вступ до регресії, та принципів роботи методів машинного навчання | lab1/lab-1.ipynb | Done
+| №  | Topic                                                             | Notebook         | Status |
+|----|-------------------------------------------------------------------|------------------|--------|
+| 1. | Вступ до регресії, та принципів роботи методів машинного навчання | lab1/lab-1.ipynb | Done   |
+ | 2. | Основи класифікації | lab2/lab-2.ipynb | Done |
 
 New labs will be added to this table as they are completed.
 
@@ -22,7 +23,9 @@ Repository structure
 ├── README.md
 ├── data/
 │   └── bodyfat.csv          # dataset for Lab 1 (not tracked, see below)
-└── lab1/
-    └── lab-1.ipynb
+├── lab1/
+│   └── lab-1.ipynb
+└── lab2/
+    └── lab-2.ipynb
 ```
 Each lab lives in its own folder. Notebooks read data from ../data/, so run them from inside their lab folder.
